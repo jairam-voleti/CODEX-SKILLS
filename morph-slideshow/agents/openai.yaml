@@ -1,0 +1,12 @@
+interface:
+  display_name: Morph Slideshow
+  short_description: Build cinematic PowerPoints inspired by Mix Slides
+  default_prompt: Use $morph-slideshow to create an editable cinematic PowerPoint
+    on my topic.
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
