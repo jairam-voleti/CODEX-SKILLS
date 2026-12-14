@@ -1,0 +1,4 @@
+interface:
+  display_name: "P2S Part Designer"
+  short_description: "Design functional printed parts from a few measurements"
+  default_prompt: "Use $design-for-p2s to design a printable part from my mounting points and intended use."
